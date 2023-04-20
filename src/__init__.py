@@ -1,0 +1,1 @@
+"""NimbusScribe core package."""
